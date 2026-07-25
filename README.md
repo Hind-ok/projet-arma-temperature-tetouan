@@ -94,8 +94,6 @@ Le modèle final estimé (paramètres ADAM) :
 
 **AIC = 336.33** · **BIC = 355.10**
 
-![Prévision finale](images/06_prevision_finale.png)
-
 ---
 
 ## 🛠️ Technologies utilisées
@@ -120,7 +118,3 @@ Le modèle final estimé (paramètres ADAM) :
 ## 👤 Auteur
 
 Projet réalisé dans le cadre du cours de Séries Temporelles — Master 1 Data Science, ENS Tétouan.
-
-## 📄 Licence
-
-Ce projet est distribué sous licence MIT — voir le fichier [LICENSE](LICENSE) pour plus de détails.
